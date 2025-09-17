@@ -1,0 +1,65 @@
+header{
+    background-color: rgb(24, 150, 47);
+
+    text-align: center;
+    font: bold;
+    font-size: large;
+    top: 0;
+    padding: 5px;
+    z-index: 1000;
+    border-bottom: 2px solid;
+    size: 100px;
+    transition: all 0.3s ease;
+
+
+}
+a.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: #ff9800;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav{
+    margin: 20px;
+    text-align: center;
+    margin-top: 5px;
+}
+/* efekt po najechaniu */
+a.btn:hover{ 
+    background-color: #ff0000;
+    transform: scale(1.10)
+
+}
+/* efekt po nacisnieciu */
+a.btn:active{
+     background-color: #bf360c;
+}
+main{
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    
+}
+h3{
+    text-align: justify;
+
+}
+li{
+    text-align: justify;
+}
+p{
+    text-align: left;
+}
+header h1 {
+  margin: 0;
+  color: white;
+  font:Arial bold;
+}
+footer{
+    background-color:rgb(24, 150, 47) ;
+    font-size: xx-large;
+}
